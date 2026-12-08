@@ -9,6 +9,7 @@
 
 - **Handwritten Classifier:** [Source code](https://github.com/hanbanthan/handwritten-classifier)
 - **Landmark Classification:** [Source code](https://github.com/hanbanthan/landmark-classification)
+- **Text Translation and Sentiment Analysis:** [Source code](https://github.com/hanbanthan/text-translation-and-sentiment-analysis)
 
 ## Data Analytics
 
