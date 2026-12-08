@@ -1,8 +1,6 @@
 # Selected Projects
 
 ## Machine Learning
-
-- **Charity Dataset - Supervised Learning:** Applied supervised learning methods to a charity dataset. [Source code](https://github.com/hanbanthan/charity)
 - **Flower Image Classifier:** Developed a Python application to train an image classifier and predict the class of new images. [Source code](https://github.com/hanbanthan/flower-classifer)
 
 ## Deep Learning
